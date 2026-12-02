@@ -38,7 +38,11 @@
 
 ## Используемые библиотеки
 pandas
+
 matplotlib
+
 seaborn
+
 scipy
+
 statsmodels
